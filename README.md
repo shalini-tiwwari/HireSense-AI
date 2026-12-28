@@ -1,97 +1,58 @@
-# 🚀 HireSense-Ai – AI-Powered Resume Screening & Candidate Matching
+# HireSense AI
 
-HireSense-Ai is an AI-powered recruitment platform designed to simplify the hiring process. It helps recruiters manage job openings, analyze candidate resumes, extract skills, and match candidates with suitable job opportunities.
+AI-powered resume screening and candidate matching system.
 
-## ✨ Features
+HireSense AI helps compare candidate resumes against a specific job and rank candidates for that role, so screening can start from the closest matches instead of a pile of unranked applications.
 
-- **Job Management:** Create and manage job postings.
-- **Resume Upload:** Upload candidate resumes for analysis.
-- **Resume Parsing:** Extract candidate information and skills from resumes.
-- **AI-Powered Matching:** Match candidates with job requirements.
-- **Semantic Matching:** Analyze the relevance of candidate skills and job descriptions.
-- **Candidate Evaluation:** Help recruiters identify suitable candidates.
-- **User-Friendly Interface:** Simple and interactive frontend.
+> **Status:** Currently building. This project is under active development and is not yet a finished product.
 
-## 🛠️ Tech Stack
+## What it does
 
-| Technology | Purpose |
-|---|---|
-| Python | Backend programming |
-| FastAPI | Backend API |
-| React.js | Frontend |
-| Vite | Frontend development |
-| JavaScript | Frontend logic |
-| SQLAlchemy | Database interaction |
-| AI / NLP | Resume analysis and matching |
-| Git & GitHub | Version control |
+1. Create a job with its requirements.
+2. Compare candidate resumes against that job.
+3. View candidates ranked by how well they match the role.
 
-## 📁 Project Structure
+## Features
+
+- **Create jobs** — add job postings to screen candidates against.
+- **Resume comparison** — compare resumes with a job's requirements.
+- **Candidate rankings** — rank candidates for a job by match.
+- **Matching modules** — the backend includes dedicated matching and semantic-matching logic (`matcher.py`, `semantic_matcher.py`) and candidate extraction (`candidate_extractor.py`).
+
+## Tech stack
+
+| Layer | Technology |
+| --- | --- |
+| Backend | Python, FastAPI, Pydantic, SQLAlchemy |
+| Frontend | React, Vite, Tailwind CSS |
+
+## Project structure
 
 ```text
-HireSense-Ai/
-│
-├── backend/
-│   ├── candidate_extractor.py
-│   ├── database.py
-│   ├── main.py
-│   ├── matcher.py
-│   ├── models.py
-│   ├── resume.py
-│   ├── semantic_matcher.py
-│   └── test files
-│
-├── frontend/
-│   ├── public/
-│   ├── src/
-│   │   ├── assets/
-│   │   ├── App.jsx
-│   │   ├── App.css
-│   │   ├── index.css
-│   │   └── main.jsx
-│   ├── package.json
-│   └── vite.config.js
-│
-└── README.md
+HireSense-AI/
+├── backend/    # FastAPI application (main.py, routers, matching modules)
+└── frontend/   # React + Vite application
 ```
 
-## ⚙️ Installation & Setup
+## How to run
 
-### 1. Clone the Repository
+Clone the repository:
 
 ```bash
 git clone https://github.com/shalini-tiwwari/HireSense-AI.git
 cd HireSense-AI
 ```
 
-### 2. Backend Setup
+### Backend
 
 ```bash
 cd backend
-python -m venv venv
-```
-
-Activate the virtual environment:
-
-**Windows:**
-```bash
-venv\Scripts\activate
-```
-
-Install the backend dependencies required by the project, then run:
-
-```bash
 uvicorn main:app --reload
 ```
 
-Backend API:
-`http://127.0.0.1:8000`
+The backend runs with Uvicorn as configured in `backend/main.py`. Backend dependencies are not yet pinned in a requirements file, so install FastAPI, Uvicorn and the other packages imported by the backend before starting it.
 
-API Documentation:
-`http://127.0.0.1:8000/docs`
-
-### 3. Frontend Setup
-
-Open a new terminal:
+### Frontend
 
 ```bash
 cd frontend
@@ -99,31 +60,6 @@ npm install
 npm run dev
 ```
 
-Open the local URL displayed by Vite in your browser.
+## Author
 
-## 🎯 Project Objective
-
-The main objective of HireSense-Ai is to make recruitment faster and more efficient by using AI-based resume analysis and candidate matching.
-
-It aims to reduce manual resume screening efforts and help recruiters make better-informed hiring decisions.
-
-## 🔮 Future Enhancements
-
-- Advanced AI-based candidate ranking.
-- Improved resume analysis.
-- Candidate dashboard.
-- Enhanced job recommendation system.
-- Improved matching accuracy.
-- More detailed recruitment analytics.
-
-## 👩‍💻 Author
-
-**Shalini**
-
-GitHub: [shalini-tiwwari](https://github.com/shalini-tiwwari)
-
----
-
-⭐ If you find this project interesting, consider giving it a star!
-
-**HireSense-Ai – Smarter Hiring Starts Here.**
+Built by [Shalini Tiwari](https://github.com/shalini-tiwwari).
