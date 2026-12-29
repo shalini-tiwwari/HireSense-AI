@@ -1,4 +1,4 @@
-
+import Logo from "./logo";
 import { useState, useEffect } from "react";
 import "./App.css";
 
@@ -418,17 +418,18 @@ const handleMatch = async (jobId) => {
     <div className="app">
 
       {/* Sidebar */}
-      <aside className="sidebar">
-        <h2>HireSense-Ai</h2>
+      {/* Sidebar */}
+<aside className="sidebar">
+  <Logo />
 
-        <nav>
-          <p className="active">Dashboard</p>
-          <p>Jobs</p>
-          <p>Candidates</p>
-          <p>Resume Screening</p>
-          <p>Settings</p>
-        </nav>
-      </aside>
+  <nav>
+    <p className="active">Dashboard</p>
+    <p>Jobs</p>
+    <p>Candidates</p>
+    <p>Resume Screening</p>
+    <p>Settings</p>
+  </nav>
+</aside>
 
       {/* Main Dashboard */}
       <main className="main">

@@ -862,3 +862,213 @@ input[type="file"] ~ button {
     flex-direction: column;
   }
 }
+
+/* ==================================
+   HIRESENSE AI - FUTURISTIC UI
+   OLIVE GREEN + WHITE THEME
+================================== */
+
+:root {
+  --olive-primary: #59633a;
+  --olive-dark: #3f4828;
+  --olive-light: #b5c18a;
+  --olive-soft: #e5e9d5;
+  --page-bg: #f7f8f4;
+  --white: #ffffff;
+  --text-dark: #171914;
+  --text-muted: #777d68;
+  --olive-glow: 0 0 22px #89985a30;
+}
+
+/* Smooth experience */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--page-bg);
+  color: var(--text-dark);
+}
+
+/* Main application */
+
+.app {
+  background:
+    radial-gradient(
+      ellipse at 85% 5%,
+      #b5c18a20,
+      transparent 35%
+    ),
+    var(--page-bg);
+}
+
+/* Futuristic sidebar */
+
+.sidebar {
+  background: linear-gradient(
+    180deg,
+    #171914 0%,
+    #252a1b 100%
+  );
+
+  border-right: 1px solid #59633a50;
+  box-shadow: 5px 0 25px #17191412;
+}
+
+.logo {
+  color: var(--olive-light);
+  text-shadow: 0 0 15px #b5c18a55;
+  letter-spacing: 1px;
+}
+
+.sidebar p {
+  border: 1px solid transparent;
+  transition: all 0.3s ease;
+}
+
+.sidebar p:hover,
+.sidebar .active {
+  background: linear-gradient(
+    100deg,
+    #59633a,
+    #727e4c
+  );
+
+  border-color: #b5c18a65;
+  box-shadow: var(--olive-glow);
+  transform: translateX(4px);
+}
+
+/* Main content */
+
+.main {
+  background: transparent;
+  padding: 35px;
+}
+
+/* Dashboard heading */
+
+.header h1 {
+  font-size: 32px;
+  font-weight: 750;
+  letter-spacing: -1px;
+  background: linear-gradient(
+    100deg,
+    #25291d,
+    #59633a
+  );
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.header p {
+  color: var(--text-muted);
+  letter-spacing: 0.2px;
+}
+
+/* Modern buttons */
+
+button,
+.upload-btn {
+  background: linear-gradient(
+    135deg,
+    #59633a,
+    #727e4c
+  );
+
+  border: 1px solid #89985a50;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px #59633a20;
+  transition: all 0.25s ease;
+}
+
+button:hover,
+.upload-btn:hover {
+  background: linear-gradient(
+    135deg,
+    #3f4828,
+    #59633a
+  );
+
+  box-shadow: 0 7px 20px #59633a35;
+  transform: translateY(-3px);
+}
+
+/* Futuristic cards */
+
+.card,
+.section {
+  border: 1px solid #dfe4d2;
+  border-radius: 17px;
+  background: #ffffff;
+  box-shadow: 0 5px 22px #25291d09;
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  border-color: #b5c18a;
+  box-shadow: 0 9px 28px #59633a18;
+}
+
+/* Olive accent headings */
+
+.section h2,
+.card h2 {
+  color: #46502d;
+}
+
+/* Statistics cards */
+
+.stats-container .card {
+  border-top: 3px solid var(--olive-primary);
+  background: linear-gradient(
+    145deg,
+    #ffffff,
+    #f0f2e8
+  );
+}
+
+.stats-container .card:hover {
+  box-shadow: var(--olive-glow);
+  transform: translateY(-5px);
+}
+
+/* Modern inputs */
+
+input,
+textarea,
+select {
+  border: 1px solid #d9ddce;
+  border-radius: 10px;
+  transition: all 0.25s ease;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  border-color: var(--olive-primary);
+  box-shadow: 0 0 0 4px #89985a25;
+}
+.brand-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px 25px;
+  color: #ffffff;
+  font-size: 21px;
+  font-weight: 750;
+  white-space: nowrap;
+}
+
+.brand-logo strong {
+  color: #b5c18a;
+}
+
+.brand-icon {
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  filter: drop-shadow(0 0 7px #b5c18a55);
+}
