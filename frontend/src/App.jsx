@@ -223,6 +223,44 @@ useEffect(() => {
     setExperience("");
     setJobMessage("");
   };
+
+const handleDeleteJob = async (jobId) => {
+  const confirmDelete = window.confirm(
+    "Are you sure you want to delete this job?"
+  );
+
+  if (!confirmDelete) return;
+
+  try {
+    const response = await fetch(
+      `http://127.0.0.1:8000/jobs/${jobId}`,
+      {
+        method: "DELETE",
+      }
+    );
+
+    const data = await response.json();
+
+    if (!response.ok) {
+      throw new Error(data.detail || "Failed to delete job");
+    }
+
+    setJobs((prevJobs) =>
+      prevJobs.filter((job) => job.id !== jobId)
+    );
+
+    if (editingJobId === jobId) {
+      handleCancelEdit();
+    }
+
+    setJobMessage("Job deleted successfully!");
+
+  } catch (error) {
+    console.error("Delete Job Error:", error);
+    setJobMessage("Unable to delete job. Please try again.");
+  }
+};
+
   // 7. Match latest uploaded candidate
 const handleMatch = async (jobId) => {
   if (!candidateInfo || !candidateInfo.skills) {
@@ -626,6 +664,15 @@ const handleMatch = async (jobId) => {
                     >
                       Edit Job
                     </button>
+
+                    <button
+                     type="button"
+                    className="delete-btn"
+                    onClick={() => handleDeleteJob(job.id)}
+                    >
+                    Delete Job
+                    </button>
+
                   </div>
 
                 </div>
